@@ -1,0 +1,6 @@
+Method,Accuracy,Macro F1,Negative found,Neutral found,Positive found
+Always Positive,0.6158,0.2541,0.0,0.0,1.0
+TextBlob (original),0.5562,0.426,0.192,0.5283,0.7432
+TextBlob (narrow neutral),0.6699,0.5069,0.3929,0.283,0.8559
+VADER,0.7212,0.5367,0.5804,0.1321,0.8626
+Trained model,0.8239,0.6225,0.8527,0.1321,0.8919
